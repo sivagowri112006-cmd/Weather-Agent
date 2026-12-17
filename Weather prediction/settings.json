@@ -1,0 +1,10 @@
+{
+  "schedule_times": [
+    "07:00",
+    "18:00"
+  ],
+  "schedule_interval_minutes": 0,
+  "recipients": [
+    "j.9025901507@gmail.com"
+  ]
+}
